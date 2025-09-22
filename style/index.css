@@ -1,31 +1,192 @@
-header{
+.body{
+
+  max-width: fit-content;
+  max-height: fit-content;
+  margin: 15px;
+  border-radius: 15px;
+  border-width: 15px;
+  border-style: solid;
+  border: 200px;
+  border-color: black;
+  background-color: orange;
+  color: antiquewhite;
+}
+.header{
+  
+  font-weight: 400;
+  font-style: normal;
+  font-size: 26px;}
+
+.logo{
+  margin-top: 30px ;
+  margin-left: 30px;
+  width: 150px;
+  height: 70px;
+}
+.about-us{
+  color: black;
+  margin-top: ;
+  margin-left: 20px;
+  
+}
+.contact-us{
 
 }
-.About us{}
-.Contact Us{}
-.Adoption Process{}
-.Out Cats{}
-       
-.main{
 
+          
+.follow-us{
+
+  background-color: white;
+  font-family: "Lobster", sans-serif;
 }
+
+.follow-us{
+    background-color: #ffffff;
+    color: #173A56; 
+    border-color: #BCD0E5;
+    border-style: solid;
+    border-radius: 5px;
+    width: 102px; 
+    height: 46px; 
+    font-size: 16px;
+    font-weight: 600;
+    height: 50px;
+    width: 90px;
+    margin-left: 100px;
+}
+
+.follow-us:hover {
+    text-decoration: underline;
+    background-color: rgba(77, 142, 255, 0.514);
+}
+.main{}
+
 .h1{
-    font-family: "Lobster", sans-serif;
-    font-weight: 400;
-    font-style: normal;
-}
-
-.h2{
   font-family: "Lobster", sans-serif;
   font-weight: 400;
   font-style: normal;
+  font-size: 96px;
+  width: 1470px;
+  margin-left: 40px;
 }
-.p{
+.pumpkin{
+  
+  width: 250px;
+  height: 250px;
+  transition: width 2s, height 2s, background-color 2s, transform 2s;
+}
+.pumpkin:hover{
+  width: 300px;
+  height: 300px;
+  transform: rotate(180deg);
+}
+
+.h2{  
+  font-family: "Lobster", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 76px;
+  width: 1310px;
+  margin-left: 40px;
 
 }
+.p1{
+  font-weight: 400;
+  font-style: normal;
+  font-size: 36px;
+  color: black;
+  width: 1310px;
+  margin-left: 40px;
+}
+
 .h3{
+  font-family: "Lobster", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 46px;
+  width: 1310px;
+  margin-left: 40px;
+}
+.cobweb{
+width: 250px;
+height: 250px;
+margin-left: 650px;
+margin-top: -190px;
+}          
+.p2{
+  font-weight: 400;
+  font-style: normal;
+  font-size: 36px;
+  color: black;
+  width: 1310px;
+  margin-left: 40px;
+}
+.p3{
+  font-weight: 400;
+  font-style: normal;
+  font-size: 36px;
+  color: black;
+  width: 1310px;
+  margin-left: 40px;
+}   
+            
+.register{
+  background-color: #ffffff;
+  color: #173A56; 
+  border-color: black;
+  border-style: solid;
+  border-radius: 10px;
+  font-size: 30px;
+  font-weight: 600;
+  height: 120px;
+  width: 195px;
+  margin-left: 40px;
+}
+
+.register:hover {
+    text-decoration: underline;
+    background-color: rgba(77, 142, 255, 0.514);
+}
+            
+.card__animation
+.card__cat{
+width: 400px;
+height: 400px;
 
 }
+
+.envelop{
+  margin-left: 30px;
+}
+.card__bats
+{
+  width: 400px;
+  height: 400px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 .button{
     position: absolute;
     justify-content: center;
