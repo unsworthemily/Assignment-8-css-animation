@@ -10,10 +10,15 @@ header{
 
 }
 .h1{
-
+    font-family: "Lobster", sans-serif;
+    font-weight: 400;
+    font-style: normal;
 }
-.h2{
 
+.h2{
+  font-family: "Lobster", sans-serif;
+  font-weight: 400;
+  font-style: normal;
 }
 .p{
 
@@ -22,8 +27,45 @@ header{
 
 }
 .button{
+    position: absolute;
+    justify-content: center;
+    bottom: 10px;
+    width: 90%;
+    height: 40px;
+    border: red;
+    background-color: blueviolet;
+    font-weight: bold;
 
 }
 .svg{
 
+}
+
+
+animation-direction: reverse;
+animation-fill-mode:none;
+
+img:hover{
+    animation-play-state: paused;
+}
+
+@keyframes imgzoom {
+    from{transform: scale() rotate();}
+    to {transform: scale() rotate();}
+}
+
+
+@keyframes imgZoom{
+0%{transform: scale() rotate();}
+50%{transform: scale() rotate();}
+100%{transform: scale() rotate();}
+}
+
+
+
+
+.lobster-regular {
+  font-family: "Lobster", sans-serif;
+  font-weight: 400;
+  font-style: normal;
 }
